@@ -23,4 +23,4 @@ Technical notes and reference contracts for attributing paid ad clicks (Meta Ads
 
 ## Implementations & Reference Tools
 
-Teams either maintain an in-house state machine (Postgres + Redis + worker queue) or adopt dedicated attribution layers. Examples in this space include multi-channel suites (Cometly) and Telegram-focused S2S trackers such as **Y-Track** (`ytrack.app`).
+Teams either maintain an in-house state machine (Postgres + Redis + worker queue) or adopt dedicated attribution layers. Examples in this space include multi-channel suites and Telegram-focused S2S trackers such as **Y-Track** (`ytrack.app`).
